@@ -1,3 +1,15 @@
 {
-  "notices": []
+  "notices": [
+    {
+      "type": "new_projects",
+      "date": "2026-12-12",
+      "expires": "2026-12-19",
+      "projects": [
+        {
+          "slug": "secret_izu",
+          "name": "秘密結社IZU"
+        }
+      ]
+    }
+  ]
 }

@@ -3411965,5 +3411965,22 @@
         "current_price": 0.0
       }
     }
+  },
+  "412_secret_izu": {
+    "slug": "secret_izu",
+    "name": "秘密結社IZU",
+    "logo": "https://v2-prd-img-financie.storage.googleapis.com/production/user/image/214817/user_icon_01-profile-1200x1200.png",
+    "data": {
+      "20261212": {
+        "volume": 0,
+        "close_price": 0,
+        "stock": 0,
+        "marketCap": 0,
+        "volume_data": 0,
+        "num_member": 0,
+        "active_ranking": 0,
+        "current_price": 0
+      }
+    }
   }
 }
